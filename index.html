@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fustería Soler · Fusteria a mida a Manises, València</title>
+<meta name="description" content="Taller de carpintería artesanal en el Polígono La Cova, Manises. Armarios, cocinas, mesas y puertas a medida para Valencia y comarca.">
+<meta property="og:title" content="Fustería Soler · Carpintería a medida en Manises">
+<meta property="og:description" content="Taller artesanal en Manises. Muebles, cocinas y puertas a medida para Valencia.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1611048268330-53de574cae3b?auto=format&fit=crop&w=1200&h=630&q=80">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --glaze:#F4F1E9;
+  --glaze2:#EAE5D9;
+  --cobalt:#1E3B6B;
+  --cobalt-d:#14284A;
+  --lustre:#A97A34;
+  --fusta:#7C5432;
+  --tinta:#1B1D20;
+  --gris:#6B675F;
+  --s:"Newsreader",Georgia,serif;
+  --b:"Barlow",system-ui,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--glaze);color:var(--tinta);
+  font-family:var(--s);font-size:18.5px;line-height:1.66;font-weight:400;
+  -webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+img{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--lustre);outline-offset:3px}
+
+/* rejilla propia, no una wrap uniforme */
+.pad{padding-inline:clamp(18px,4.5vw,64px)}
+.mx{max-width:1380px;margin-inline:auto}
+
+h1,h2,h3{font-weight:400;margin:0;letter-spacing:-.018em;font-family:var(--s)}
+h1{font-size:clamp(38px,5.6vw,74px);line-height:1.04}
+h2{font-size:clamp(27px,3.5vw,46px);line-height:1.1}
+h3{font-size:clamp(19px,1.9vw,24px);line-height:1.25}
+.va{font-style:italic;font-weight:300;color:var(--cobalt)}
+.mini{font-family:var(--b);font-size:12px;font-weight:600;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--lustre)}
+p{margin:0 0 1.05em}
+.gris{color:var(--gris)}
+
+/* ── NAV: asimétrica, sin centrar ── */
+header.top{position:sticky;top:0;z-index:60;background:var(--glaze);
+  border-bottom:1px solid rgba(27,29,32,.16)}
+.top__in{display:flex;align-items:baseline;gap:clamp(16px,4vw,54px);
+  padding-block:15px;flex-wrap:wrap}
+.logo{font-family:var(--s);font-size:22px;font-weight:400;text-decoration:none;
+  letter-spacing:-.02em;white-space:nowrap}
+.logo b{font-weight:500}
+.logo i{font-style:italic;color:var(--cobalt)}
+.top nav{display:flex;gap:26px;font-family:var(--b);font-size:14.5px;margin-left:auto}
+.top nav a{text-decoration:none;color:var(--gris);padding-bottom:2px;
+  border-bottom:1px solid transparent;transition:border-color .2s,color .2s}
+.top nav a:hover{color:var(--tinta);border-bottom-color:var(--lustre)}
+.tel{font-family:var(--b);font-weight:600;font-size:14.5px;text-decoration:none;
+  color:var(--cobalt);white-space:nowrap;border-bottom:2px solid var(--lustre);padding-bottom:1px}
+@media(max-width:860px){.top nav{display:none}.tel{margin-left:auto}}
+
+/* ── HERO partido, foto sangrando por la derecha ── */
+.hero{display:grid;grid-template-columns:1fr;gap:clamp(24px,3vw,38px);
+  padding-block:clamp(32px,4.6vw,60px)}
+@media(min-width:1000px){
+  .hero{grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:clamp(30px,4vw,56px);
+    align-items:center}
+}
+.hero__kick{display:block;margin-bottom:20px}
+.hero h1{max-width:24ch;text-wrap:balance}
+.hero__p{font-size:clamp(18px,1.55vw,21px);max-width:41ch;margin-top:26px;color:var(--gris)}
+.hero__cta{display:flex;flex-wrap:wrap;gap:11px;align-items:center;margin-top:28px}
+.a-wa{font-family:var(--b);font-weight:600;font-size:15px;text-decoration:none;
+  background:var(--cobalt);color:var(--glaze);padding:14px 26px;
+  display:inline-flex;align-items:center;gap:9px;transition:background .2s}
+.a-wa:hover{background:var(--cobalt-d)}
+.a-txt{font-family:var(--b);font-weight:500;font-size:15px;color:var(--gris);
+  text-decoration:none;border-bottom:1px solid rgba(27,29,32,.3);padding-bottom:2px}
+.a-txt:hover{color:var(--tinta);border-bottom-color:var(--lustre)}
+.hero__img{position:relative}
+@media(min-width:1000px){
+  /* la foto se sale del contenedor por la derecha */
+  .hero__img{margin-right:calc(-1 * clamp(18px,4.5vw,64px))}
+}
+.hero__img img{width:100%;height:clamp(210px,46vw,285px);
+  object-fit:cover;object-position:center 40%}
+@media(min-width:1000px){.hero__img img{height:clamp(370px,38vw,478px)}}
+.hero__cap{font-family:var(--b);font-size:11.5px;color:var(--gris);margin-top:9px;
+  padding-left:2px;letter-spacing:.02em}
+
+/* ── FRANJA DE AZULEJO (cerámica de Manises) ── */
+.tiles{height:44px;background:var(--cobalt);overflow:hidden}
+.tiles svg{height:44px;width:100%;display:block}
+
+/* ── TREBALLS: rejilla deliberadamente irregular ── */
+.work{padding-block:clamp(56px,7vw,104px)}
+.work__hd{display:flex;flex-wrap:wrap;align-items:baseline;gap:14px 28px;margin-bottom:34px}
+.work__hd p{margin:0;font-size:17px;color:var(--gris);max-width:38ch}
+.grid{display:grid;gap:clamp(14px,1.8vw,24px);grid-template-columns:1fr}
+@media(min-width:780px){.grid{grid-template-columns:repeat(10,1fr)}}
+figure{margin:0}
+figure img{width:100%;object-fit:cover}
+figcaption{font-family:var(--b);font-size:12.5px;color:var(--gris);margin-top:9px;
+  display:flex;flex-wrap:wrap;gap:4px 12px}
+figcaption b{font-family:var(--s);font-size:16.5px;font-weight:500;color:var(--tinta)}
+@media(min-width:780px){
+  .f1{grid-column:1 / span 6}                  .f1 img{aspect-ratio:16/11}
+  .f2{grid-column:7 / span 4}                  .f2 img{aspect-ratio:4/5}
+  .f3{grid-column:1 / span 3;margin-top:28px}  .f3 img{aspect-ratio:1/1}
+  .f4{grid-column:4 / span 4}                  .f4 img{aspect-ratio:5/4}
+  .f5{grid-column:8 / span 3;margin-top:56px}  .f5 img{aspect-ratio:4/5}
+}
+@media(max-width:779px){figure img{aspect-ratio:4/3}}
+
+/* ── QUI SOM ── */
+.about{background:var(--glaze2);padding-block:clamp(58px,7.5vw,116px)}
+.about__g{display:grid;grid-template-columns:1fr;gap:34px}
+@media(min-width:960px){
+  .about__g{grid-template-columns:minmax(0,.42fr) minmax(0,.58fr);
+    gap:clamp(32px,5vw,78px);align-items:start}
+}
+.about img{width:100%;aspect-ratio:16/10;object-fit:cover}
+@media(min-width:960px){.about img{aspect-ratio:5/6}}
+.about h2{margin-bottom:24px;max-width:14ch}
+.about p{max-width:52ch;color:#4C4942}
+.pull{margin:38px 0 34px;padding-top:24px;border-top:1px solid rgba(27,29,32,.22);
+  font-size:clamp(20px,2.2vw,25px);line-height:1.44;font-style:italic;font-weight:300;color:var(--cobalt)}
+.pull::before{content:"\201D";display:block;font-family:var(--s);font-style:normal;
+  font-size:46px;line-height:.55;color:var(--lustre);margin-bottom:18px}
+.pull span{display:block;font-family:var(--b);font-style:normal;font-size:11.5px;
+  font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--gris);margin-top:16px}
+.rafa{font-family:var(--b);font-size:14px;color:var(--gris);margin-top:26px;
+  padding-top:18px;border-top:1px solid rgba(27,29,32,.16)}
+
+/* ── QUÈ FEM: lista editorial, no tarjetas ── */
+.list{padding-block:clamp(56px,7vw,104px)}
+.list__g{display:grid;grid-template-columns:1fr;gap:36px}
+@media(min-width:1020px){.list__g{grid-template-columns:minmax(0,1.35fr) minmax(0,.65fr);gap:clamp(34px,5vw,80px)}}
+.rows{border-top:1px solid rgba(27,29,32,.2)}
+.row{display:grid;grid-template-columns:1fr;gap:6px 30px;
+  padding:22px 0;border-bottom:1px solid rgba(27,29,32,.14)}
+@media(min-width:640px){.row{grid-template-columns:minmax(0,.4fr) minmax(0,.6fr);align-items:baseline}}
+.row h3{letter-spacing:-.02em}
+.row p{margin:0;font-size:16.5px;color:var(--gris)}
+.list aside img{width:100%;aspect-ratio:16/10;object-fit:cover}
+@media(min-width:1020px){.list aside img{aspect-ratio:4/5}}
+@media(min-width:1020px){.list aside{position:sticky;top:96px}}
+.list aside p{font-family:var(--b);font-size:13px;color:var(--gris);margin-top:12px}
+
+/* ── RESSENYA única, no tres tarjetas ── */
+.quote{background:var(--cobalt);color:var(--glaze);padding-block:clamp(56px,7vw,110px)}
+.quote__in{max-width:900px}
+.quote blockquote{margin:0;font-size:clamp(23px,3.1vw,42px);line-height:1.26;
+  font-weight:300;font-style:italic;letter-spacing:-.02em}
+.quote .stars{color:#E5B44F;letter-spacing:.2em;font-size:15px;margin-bottom:22px;display:block}
+.quote footer{font-family:var(--b);font-size:14px;margin-top:28px;color:rgba(244,241,233,.72)}
+.quote footer a{color:#E5B44F;text-decoration:underline;text-underline-offset:3px}
+
+/* ── CONTACTE ── */
+.contact{padding-block:clamp(56px,7vw,104px)}
+.contact__g{display:grid;grid-template-columns:1fr;gap:40px}
+@media(min-width:940px){.contact__g{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(34px,6vw,90px)}}
+.contact h2{margin-bottom:22px;max-width:13ch}
+.dl{margin:26px 0 0;font-family:var(--b);font-size:15.5px;line-height:1.75}
+.dl dt{font-size:11.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--lustre);margin-top:18px}
+.dl dd{margin:2px 0 0;color:#4C4942}
+.dl a{color:var(--cobalt);text-decoration:none;border-bottom:1px solid rgba(30,59,107,.3)}
+.dl a:hover{border-bottom-color:var(--cobalt)}
+form{display:grid;gap:20px}
+label{display:grid;gap:7px;font-family:var(--b);font-size:12px;font-weight:600;
+  letter-spacing:.08em;text-transform:uppercase;color:var(--gris)}
+input,textarea{font-family:var(--s);font-size:17.5px;color:var(--tinta);
+  background:transparent;border:0;border-bottom:1px solid rgba(27,29,32,.3);
+  padding:9px 0;transition:border-color .2s}
+textarea{min-height:104px;resize:vertical}
+input:focus,textarea:focus{outline:0;border-bottom-color:var(--lustre)}
+input::placeholder,textarea::placeholder{color:rgba(27,29,32,.32)}
+button{font-family:var(--b);font-weight:600;font-size:15px;background:var(--cobalt);
+  color:var(--glaze);border:0;padding:15px 32px;justify-self:start;cursor:pointer;
+  transition:background .2s}
+button:hover{background:var(--cobalt-d)}
+.small{font-family:var(--b);font-size:12.5px;color:var(--gris);margin:0}
+
+/* ── PEU ── */
+footer.bot{border-top:1px solid rgba(27,29,32,.18);padding-block:30px 34px;font-family:var(--b);font-size:13px;color:var(--gris)}
+.bot__in{display:flex;flex-wrap:wrap;gap:10px 30px;align-items:baseline}
+.bot a{color:var(--gris);text-decoration:none;border-bottom:1px solid transparent}
+.bot a:hover{border-bottom-color:var(--lustre)}
+.bot .r{margin-left:auto}
+
+/* aparición: sutil, sin barridos ni contadores */
+.ap{opacity:0;transform:translateY(14px);transition:opacity .7s ease,transform .7s ease}
+.ap.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .ap{opacity:1;transform:none;transition:none}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="top__in pad mx">
+    <a class="logo" href="#dalt"><b>Fustería</b> <i>Soler</i></a>
+    <nav>
+      <a href="#treballs">Trabajos</a>
+      <a href="#taller">El taller</a>
+      <a href="#fem">Qué hacemos</a>
+      <a href="#contacte">Contacto</a>
+    </nav>
+    <a class="tel" href="tel:+34696682897">696 68 28 97</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero pad mx" id="dalt">
+  <div>
+    <span class="mini hero__kick">Fusteria a mida · Manises, l'Horta</span>
+    <h1>Muebles que se hacen<br>para <span class="va">un sitio concreto</span></h1>
+    <p class="hero__p">
+      Taller de carpintería en el Polígono La Cova. Armarios, cocinas, mesas y
+      puertas para casas y locales de Valencia, cortados y montados por nosotros.
+    </p>
+    <div class="hero__cta">
+      <a class="a-wa" href="https://wa.me/34696682897" target="_blank" rel="noopener">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.7-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.7 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5 0-.2 0-.4 0-.5 0-.2-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5 4.4.7.3 1.2.5 1.7.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.4 1.3 4.9L2 22l5.3-1.4c1.4.8 3 1.2 4.7 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2z"/></svg>
+        Mándanos una foto
+      </a>
+      <a class="a-txt" href="#treballs">o mira antes lo que hacemos</a>
+    </div>
+  </div>
+  <div class="hero__img">
+    <img src="https://images.unsplash.com/photo-1683115099089-363badefcc25?auto=format&fit=crop&w=1100&q=80"
+         alt="Carpintero cortando una tabla en el taller" fetchpriority="high" width="1100" height="1467">
+    <p class="hero__cap">Taller, Polígono La Cova. Manises.</p>
+  </div>
+</section>
+
+<!-- azulejo de Manises -->
+<div class="tiles" aria-hidden="true">
+  <svg viewBox="0 0 240 60" preserveAspectRatio="xMidYMid slice">
+    <defs>
+      <pattern id="az" width="60" height="60" patternUnits="userSpaceOnUse">
+        <rect width="60" height="60" fill="#1E3B6B"/>
+        <path d="M30 6 L42 18 L30 30 L18 18 Z" fill="none" stroke="#A97A34" stroke-width="1.6"/>
+        <path d="M30 30 L42 42 L30 54 L18 42 Z" fill="none" stroke="#A97A34" stroke-width="1.6"/>
+        <path d="M0 30 L12 18 L12 42 Z" fill="#A97A34" opacity=".55"/>
+        <path d="M60 30 L48 18 L48 42 Z" fill="#A97A34" opacity=".55"/>
+        <circle cx="30" cy="18" r="2.6" fill="#F4F1E9"/>
+        <circle cx="30" cy="42" r="2.6" fill="#F4F1E9"/>
+      </pattern>
+    </defs>
+    <rect width="240" height="60" fill="url(#az)"/>
+  </svg>
+</div>
+
+<!-- TREBALLS -->
+<section class="work pad mx" id="treballs">
+  <div class="work__hd">
+    <h2>Trabajos <span class="va">del taller</span></h2>
+    <p>Cada pieza sale de una medida tomada en casa del cliente. Ninguna se repite.</p>
+  </div>
+  <div class="grid">
+    <figure class="f1 ap">
+      <img src="https://images.unsplash.com/photo-1611048268330-53de574cae3b?auto=format&fit=crop&w=1300&q=80" alt="Mesa de comedor de roble macizo con sillas" loading="lazy" width="1300" height="975">
+      <figcaption><b>Mesa de roble macizo</b><span>Comedor · Valencia</span></figcaption>
+    </figure>
+    <figure class="f2 ap">
+      <img src="https://images.unsplash.com/photo-1721044168675-b577e899413d?auto=format&fit=crop&w=900&q=80" alt="Armario a medida con frentes y cajoneras" loading="lazy" width="900" height="1200">
+      <figcaption><b>Armario de pared</b><span>Manises</span></figcaption>
+    </figure>
+    <figure class="f3 ap">
+      <img src="https://images.unsplash.com/photo-1678184095566-3980f43c41eb?auto=format&fit=crop&w=800&q=80" alt="Detalle de corte sobre una tabla de madera" loading="lazy" width="800" height="800">
+      <figcaption><b>Corte y ajuste</b><span>Proceso</span></figcaption>
+    </figure>
+    <figure class="f4 ap">
+      <img src="https://images.unsplash.com/photo-1662454419622-a41092ecd245?auto=format&fit=crop&w=1000&q=80" alt="Mueble de salón con estanterías a medida" loading="lazy" width="1000" height="1250">
+      <figcaption><b>Mueble de salón</b><span>Quart de Poblet</span></figcaption>
+    </figure>
+    <figure class="f5 ap">
+      <img src="https://images.unsplash.com/photo-1605125626499-e2c7efbd1ab3?auto=format&fit=crop&w=900&q=80" alt="Estantería de madera con marcos" loading="lazy" width="900" height="1200">
+      <figcaption><b>Estantería</b><span>Nogal</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- QUI SOM -->
+<section class="about" id="taller">
+  <div class="about__g pad mx">
+    <div class="ap">
+      <img src="https://images.unsplash.com/photo-1683115099191-51e617fc5ff1?auto=format&fit=crop&w=900&q=80" alt="Panel de herramientas colgadas en la pared del taller" loading="lazy" width="900" height="1080">
+    </div>
+    <div>
+      <span class="mini">Qui som</span>
+      <h2 style="margin-top:14px">Somos una empresa joven<br>con <span class="va">oficio viejo</span></h2>
+      <p>
+        Abrimos el taller en Manises hace pocos años. Poco tiempo para una carpintería,
+        pero el oficio no se aprende en la oficina y aquí llevamos trabajando la madera
+        bastante más que eso.
+      </p>
+      <p>
+        Trabajamos por encargo, siempre igual. Vamos al sitio, medimos, hablamos de qué
+        madera y qué acabado te conviene (a veces la noble no es la respuesta, depende del
+        caso), lo fabricamos en el taller y venimos a montarlo. Elegimos maderas
+        certificadas porque una mesa mal elegida se nota a los dos años.
+      </p>
+      <blockquote class="pull">
+        No somos la carpintería a medida más barata de Valencia, ni pretendemos serlo.
+        Pero tampoco somos los más caros.
+        <span>Fustería Soler</span>
+      </blockquote>
+      <p>
+        Si tienes clara la idea, la ejecutamos. Y si no la tienes clara, para eso estamos:
+        te ayudamos a decidir antes de que gastes nada.
+      </p>
+      <p class="rafa">Pregunta por Rafa. Es quien va a medir y quien va a hacerlo.</p>
+    </div>
+  </div>
+</section>
+
+<!-- QUÈ FEM -->
+<section class="list pad mx" id="fem">
+  <div class="list__g">
+    <div>
+      <span class="mini">Què fem</span>
+      <h2 style="margin:14px 0 30px">Lo que sale de aquí</h2>
+      <div class="rows">
+        <div class="row"><h3>Armarios y vestidores</h3><p>De suelo a techo, ajustados al hueco que hay, no al que debería haber. Interior repartido a tu gusto.</p></div>
+        <div class="row"><h3>Cocinas</h3><p>Cuerpos y frentes fabricados en el taller, coordinados con tu encimera y tus electrodomésticos.</p></div>
+        <div class="row"><h3>Mesas y sobres</h3><p>Comedor, escritorio o barra. Madera maciza y el canto que elijas.</p></div>
+        <div class="row"><h3>Puertas de entrada e interior</h3><p>Batientes y correderas, con ajuste de cerco, herrajes y remates.</p></div>
+        <div class="row"><h3>Estanterías y muebles de salón</h3><p>Librerías de pared, muebles de televisión y bancos de ventana.</p></div>
+        <div class="row"><h3>Restauración</h3><p>Devolver a la vida un mueble que ya tienes, cuando merece la pena arreglarlo en vez de tirarlo.</p></div>
+        <div class="row"><h3>Locales y oficinas</h3><p>Barras, mostradores y mobiliario de negocio, con plazo cerrado por escrito.</p></div>
+      </div>
+    </div>
+    <aside class="ap">
+      <img src="https://images.unsplash.com/photo-1678184096514-d28596346091?auto=format&fit=crop&w=800&q=80" alt="Tablones de madera apilados en el taller" loading="lazy" width="800" height="1000">
+      <p>Maderas certificadas. Desde las más básicas hasta las nobles, según lo que pida el trabajo.</p>
+    </aside>
+  </div>
+</section>
+
+<!-- RESSENYA -->
+<section class="quote">
+  <div class="quote__in pad mx">
+    <span class="stars">★★★★★</span>
+    <blockquote>
+      Aquí va una reseña real copiada de Google, entera y sin retocar.
+      La que mejor funciona es la que cuenta un encargo concreto.
+    </blockquote>
+    <footer>
+      Nombre del cliente · 4,6 sobre 5 en 19 reseñas ·
+      <a href="https://www.google.com/maps/search/?api=1&query=Fusteria+Soler+Manises" target="_blank" rel="noopener">Ver todas en Google</a>
+    </footer>
+  </div>
+</section>
+
+<!-- CONTACTE -->
+<section class="contact pad mx" id="contacte">
+  <div class="contact__g">
+    <div>
+      <span class="mini">Contacte</span>
+      <h2 style="margin-top:14px">Mándanos una foto<br>y <span class="va">unas medidas</span></h2>
+      <p class="gris" style="max-width:38ch">
+        Con el ancho y el alto aproximados ya te podemos orientar de precio.
+        Ir a medir no cuesta nada.
+      </p>
+      <dl class="dl">
+        <dt>Taller</dt>
+        <dd>Carrer Alt Túria, 16<br>Polígono Industrial La Cova<br>46940 Manises, València</dd>
+        <dt>Teléfono y WhatsApp</dt>
+        <dd><a href="https://wa.me/34696682897" target="_blank" rel="noopener">696 68 28 97</a></dd>
+        <dt>Cómo llegar</dt>
+        <dd><a href="https://www.google.com/maps/search/?api=1&query=Carrer+Alt+Turia+16+Manises" target="_blank" rel="noopener">Abrir en Google Maps</a></dd>
+      </dl>
+    </div>
+    <form id="f">
+      <label>Nombre y teléfono
+        <input id="n" type="text" placeholder="Rafa, 600 000 000" required>
+      </label>
+      <label>Qué necesitas y dónde
+        <input id="q" type="text" placeholder="Armario en el dormitorio, Quart de Poblet" required>
+      </label>
+      <label>Medidas y lo que se te ocurra
+        <textarea id="m" placeholder="Ancho y alto del hueco, si tienes preferencia de madera, para cuándo lo necesitas..."></textarea>
+      </label>
+      <button type="submit">Enviar por WhatsApp</button>
+      <p class="small">Se abre WhatsApp con el mensaje escrito. Puedes añadir las fotos ahí.</p>
+    </form>
+  </div>
+</section>
+
+<footer class="bot">
+  <div class="bot__in pad mx">
+    <span>Fustería Soler · Carrer Alt Túria 16, Manises (València)</span>
+    <a href="https://wa.me/34696682897" target="_blank" rel="noopener">696 68 28 97</a>
+    <span class="r">Aviso legal · Privacidad · Cookies</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var rm = matchMedia('(prefers-reduced-motion:reduce)').matches;
+  var els = document.querySelectorAll('.ap');
+  if(!rm && 'IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(e){
+      e.forEach(function(x){ if(x.isIntersecting){ x.target.classList.add('on'); io.unobserve(x.target); } });
+    },{threshold:.1, rootMargin:'0px 0px -4% 0px'});
+    els.forEach(function(x){ io.observe(x); });
+  } else { els.forEach(function(x){ x.classList.add('on'); }); }
+
+  document.getElementById('f').addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var g = function(id){ return (document.getElementById(id).value||'').trim(); };
+    var txt = 'Hola, ' + (g('n')||'') + '.\n' + (g('q')||'') + (g('m') ? '\n' + g('m') : '');
+    window.open('https://wa.me/34696682897?text=' + encodeURIComponent(txt), '_blank', 'noopener');
+  });
+})();
+</script>
+</body>
+</html>
